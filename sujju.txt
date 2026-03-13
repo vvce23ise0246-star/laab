@@ -1,2 +1,8 @@
 sujan siri kuch kuch
+<<<<<<< HEAD
 kuch nahi bohot hota hai
+=======
+hotha hai hotha hai
+>>>>>>> f1
+
+sujju broke up
